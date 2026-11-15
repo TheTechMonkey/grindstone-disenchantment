@@ -1,0 +1,10 @@
+.gradle/
+build/
+run/
+*.log
+out/
+logs/
+*.hprof
+*.jar.old
+.idea/
+*.iml

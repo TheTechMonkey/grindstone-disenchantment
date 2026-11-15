@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.techmonkey.grindstonedisenchantment.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "GrindstoneScreenHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

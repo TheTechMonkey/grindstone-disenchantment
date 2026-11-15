@@ -1,0 +1,19 @@
+{
+  "grindstone_disenchantment.button.split": "Split",
+  "grindstone_disenchantment.button.pick": "Pick",
+  "grindstone_disenchantment.button.all": "All",
+  "grindstone_disenchantment.button.cancel": "Cancel",
+  "grindstone_disenchantment.tooltip.split": "Use blank books from the lower slot to extract as many enchantments as possible",
+  "grindstone_disenchantment.tooltip.pick": "Pick one enchantment to extract using a blank book from the lower slot",
+  "grindstone_disenchantment.tooltip.all": "Extract all removable enchantments together onto one blank book",
+  "grindstone_disenchantment.screen.choose": "Choose an Enchantment",
+  "grindstone_disenchantment.message.working": "Extracting...",
+  "grindstone_disenchantment.message.complete": "Extracted %s enchantment(s).",
+  "grindstone_disenchantment.message.partial": "Not enough blank books in the lower slot; extracted %s enchantment(s).",
+  "grindstone_disenchantment.message.invalid": "Put an enchanted item or enchanted book in the top slot.",
+  "grindstone_disenchantment.message.books": "Put blank book(s) in the lower grindstone slot.",
+  "grindstone_disenchantment.message.space": "Extracted %s enchantment(s), then ran out of inventory space.",
+  "grindstone_disenchantment.message.not_found": "That enchantment is no longer available.",
+  "grindstone_disenchantment.message.none": "No removable enchantments found.",
+  "grindstone_disenchantment.message.server_required": "Install Grindstone Disenchantment on the server."
+}
