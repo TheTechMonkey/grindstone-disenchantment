@@ -60,7 +60,7 @@ public final class GrindstoneDisenchantmentClient implements ClientModInitialize
                 .build();
             Screens.getWidgets(screen).add(all);
 
-            ScreenEvents.afterExtract(screen).register((ignored, graphics, mouseX, mouseY, tickProgress) -> {
+            ScreenEvents.afterExtract(screen).register((ignored, graphics) -> {
                 Text status = ClientController.status();
                 if (status == null) {
                     return;

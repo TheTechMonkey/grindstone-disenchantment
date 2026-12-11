@@ -22,7 +22,7 @@ public abstract class GrindstoneScreenHandlerMixin {
             int syncId, PlayerInventory inventory, ScreenHandlerContext context, CallbackInfo ci) {
         GrindstoneScreenHandler handler = (GrindstoneScreenHandler) (Object) this;
         Slot original = handler.slots.get(1);
-        Slot replacement = new Slot(original.inventory, original.getIndex(), original.x, original.y) {
+        Slot replacement = new Slot(original.inventory, original.getIndex(), original.x, original.y, Slot.Type.INPUT) {
             @Override
             public boolean canInsert(ItemStack stack) {
                 return stack.is(Items.BOOK)
